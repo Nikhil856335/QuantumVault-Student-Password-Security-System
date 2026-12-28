@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Registration</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Registration</h1>
+
+        <form id="registerForm">
+
+            <input
+                type="text"
+                name="full_name"
+                placeholder="Full Name"
+                required
+            >
+
+            <input
+                type="text"
+                name="roll_number"
+                placeholder="Roll Number"
+                required
+            >
+
+            <input
+                type="email"
+                name="email"
+                placeholder="Email Address"
+                required
+            >
+
+            <input
+                type="text"
+                name="college"
+                placeholder="College Name"
+            >
+
+            <select name="department">
+
+                <option value="">Select Department</option>
+
+                <option value="CSE">CSE</option>
+
+                <option value="ECE">ECE</option>
+
+                <option value="EEE">EEE</option>
+
+                <option value="IT">IT</option>
+
+                <option value="Mechanical">Mechanical</option>
+
+            </select>
+
+            <input
+                type="text"
+                name="exam_name"
+                placeholder="Examination Name"
+            >
+
+            <input
+                type="text"
+                name="exam_center"
+                placeholder="Exam Center"
+            >
+
+            <input
+                type="date"
+                name="exam_date"
+            >
+
+            <input
+                type="password"
+                name="password"
+                placeholder="Create Password (minimum 8 characters)"
+                minlength="8"
+                required
+            >
+
+            <button type="submit">
+                Register Student
+            </button>
+
+        </form>
+
+        <p id="registerMessage"></p>
+
+        <div id="tokenBox" class="token-box hidden">
+
+            <h3>Registration Successful!</h3>
+
+            <p>Your unique examination token:</p>
+
+            <code id="examToken"></code>
+
+            <button type="button" id="copyToken">
+                Copy Token
+            </button>
+
+            <p>Save this token safely. It will not be shown again.</p>
+
+        </div>
+
+        <a href="login.html">Already registered? Login</a>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

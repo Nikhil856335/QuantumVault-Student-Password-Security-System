@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <h2>Q-ExamAuth</h2>
+
+        <button id="logoutButton">
+            Logout
+        </button>
+
+    </nav>
+
+    <div class="container">
+
+        <h1>Student Dashboard</h1>
+
+        <h2 id="welcome"></h2>
+
+        <div id="studentDetails">
+
+            Loading student details...
+
+        </div>
+
+        <hr>
+
+        <h2>Examination Authentication</h2>
+
+        <p>Enter your roll number and exam token.</p>
+
+        <form id="verifyForm">
+
+            <input
+                type="text"
+                name="roll_number"
+                placeholder="Roll Number"
+                required
+            >
+
+            <input
+                type="text"
+                name="exam_token"
+                placeholder="Exam Authentication Token"
+                required
+            >
+
+            <button type="submit">
+                Verify Exam Access
+            </button>
+
+        </form>
+
+        <p id="verifyMessage"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
